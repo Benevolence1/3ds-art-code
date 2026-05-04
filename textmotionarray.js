@@ -41,7 +41,7 @@ let responsiveScale = min(windowWidth, windowHeight) / 500; // Scale based on sc
   index2 = noise(index) * textArray2.length; // Use noise to create a more organic change in index2
   index = index + 0.030;
   fill(colorArray[Math.floor(index) % colorArray.length]); // light text, adjust as needed
-   text(textArray[Math.floor(index) % textArray.length], windowWidth * 0.45, windowHeight / 2);
+   text(textArray[Math.floor(index) % textArray.length], windowWidth * 0.05, windowHeight / 2);
    //floor means round down to the nearest whole number, 
    // so it ensures that we get a valid index for the textArray.
   textSize((noise(50) * 50 + 20) * responsiveScale); // responsive text size
@@ -57,7 +57,7 @@ let responsiveScale = min(windowWidth, windowHeight) / 500; // Scale based on sc
   // Change windowHeight / 2 to move up/down (0 = top, windowHeight = bottom)
   textSize((noise(50) * 50 + 20) * responsiveScale); // responsive text size
   textFont(gothicfontArray[Math.floor(index) % gothicfontArray.length]);
-  text(textArray4[Math.floor(randomsmoothSpeed)], windowWidth * 0.45, windowHeight / 4);
+  text(textArray4[Math.floor(index4)], windowWidth * 0.45, windowHeight / 4);
   textArray5[Math.floor(index2)] = ""; // Clear the current word in textArray5 to create a fading effect
   // Display textArray3 spread across the background
   for (let i = 0; i < textArray3.length; i++) {
