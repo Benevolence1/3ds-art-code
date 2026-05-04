@@ -1,4 +1,3 @@
-
 let textArray = ["Good Job, ...","Well-Trained", "Sometimes, they're just going to fail", "You don't know how to do that?!?!?", 'Nuance', "...", "He's scares me"]
 let textArray2 = ["$$$", "SocioEcon", "Elementary", 'Middle-School', "Art", "High-School"]
 
